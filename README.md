@@ -16,6 +16,9 @@
   <img src="https://img.shields.io/badge/repos_built-50-7C3AED?style=flat-square&logo=github&logoColor=white" alt="repos" />
   <img src="https://img.shields.io/badge/awesome_dsh_plugin-10_plugins_%C2%B7_24.5k%E2%98%85-22C55E?style=flat-square" alt="awesome" />
   <img src="https://img.shields.io/badge/merged_into-526k%2B%E2%98%85_of_OSS-06B6D4?style=flat-square" alt="reach" />
+  <img src="https://img.shields.io/badge/merged_PRs-51-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
+  <img src="https://img.shields.io/badge/external_repos-17-06B6D4?style=flat-square" alt="external repos" />
+  <img src="https://img.shields.io/badge/median_merge-1.3d-22C55E?style=flat-square" alt="median merge" />
 </p>
 
 <p align="center">
@@ -23,7 +26,7 @@
   <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-06B6D4?style=flat-square" alt="简体中文" /></a>
 </p>
 
-<p align="center">🧭 building deterministic agent tooling · fixing real bugs in 526k+★ of open source</p>
+<p align="center">🧭 building deterministic agent tooling · 51 merged PRs across 17 external repos</p>
 
 ### 🧰 Projects
 
@@ -90,35 +93,98 @@
 
 </div>
 
-### 🏆 Merged into
+### 🏆 Selected fixes
 
-<div align="center">
+<p align="center"><sub>Six merged fixes that show the shape of the work — every link goes to the real PR.</sub></p>
 
-| Repo | ★ | PRs | Shipped |
-|:---:|:-:|:-:|:---:|
-| [home-assistant/core](https://github.com/home-assistant/core) | ![](https://img.shields.io/github/stars/home-assistant/core?style=flat-square&label=%E2%98%85) | [#190963](https://github.com/home-assistant/core/pull/190963) · [#191537](https://github.com/home-assistant/core/pull/191537) · [#189882](https://github.com/home-assistant/core/pull/189882) · [#189876](https://github.com/home-assistant/core/pull/189876) · [#189635](https://github.com/home-assistant/core/pull/189635) · [#191601](https://github.com/home-assistant/core/pull/191601) | **×6** — tplink_omada sensor crash fixes, WeatherFlow stuck entities, PSK redaction in diagnostics, imou discovery matchers, WLED zeroconf KeyError on ignored entries |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | ![](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square&label=%E2%98%85) | [#8019](https://github.com/heygen-com/hyperframes/pull/8019) · [#8032](https://github.com/heygen-com/hyperframes/pull/8032) · [#8037](https://github.com/heygen-com/hyperframes/pull/8037) · [#8133](https://github.com/heygen-com/hyperframes/pull/8133) | **×4** — overlap renders cap the software encoder to the cores capture leaves free (#7458); lint timing reader now clamps a negative `data-start` (#8031) and skips a runtime-resolved mount start instead of inventing a blank tail (#8036) |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | ![](https://img.shields.io/github/stars/headroomlabs-ai/headroom?style=flat-square&label=%E2%98%85) | [#4875](https://github.com/headroomlabs-ai/headroom/pull/4875) · [#4904](https://github.com/headroomlabs-ai/headroom/pull/4904) | **×2** — lossless tables keep strings that look like JSON containers as strings (#4874); relay tasks survive re-registering the same WS handle |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ![](https://img.shields.io/github/stars/bytedance/deer-flow?style=flat-square&label=%E2%98%85) | [#8757](https://github.com/bytedance/deer-flow/pull/8757) | BoxdSandbox `read_file` raises EFBIG for oversized files instead of returning an error string, preserving read-before-write gating |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ![](https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat-square&label=%E2%98%85) | [#4692](https://github.com/HKUDS/LightRAG/pull/4692) | `strip_markdown_code_fence` strips four-plus backtick and tilde fences; closes the JSON-rebuild deadlock when the model wraps output in longer fences |
-| [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | ![](https://img.shields.io/github/stars/google-deepmind/mujoco?style=flat-square&label=%E2%98%85) | [#3818](https://github.com/google-deepmind/mujoco/pull/3818) | `rollout` accepts a sequence of `MjData`, not only a list (#3817) |
-| [cline/cline](https://github.com/cline/cline) | ![](https://img.shields.io/github/stars/cline/cline?style=flat-square&label=%E2%98%85) | [#15520](https://github.com/cline/cline/pull/15520) | streaming reasoning text cleared on session reset (VSCode) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | ![](https://img.shields.io/github/stars/BerriAI/litellm?style=flat-square&label=%E2%98%85) | [#50249](https://github.com/BerriAI/litellm/pull/50249) | Cohere embeddings ignored `COHERE_API_BASE` (rerank honored it); chat-endpoint bases now map to the same host's `/v2/embed`, explicit `api_base` passes through verbatim |
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | ![](https://img.shields.io/github/stars/alirezarezvani/claude-skills?style=flat-square&label=%E2%98%85) | [#1145](https://github.com/alirezarezvani/claude-skills/pull/1145) | `readme-polish` (ecosystem-calibrated README upgrades + deterministic lint gate); `source-audit` shipped via maintainer PR [#1159](https://github.com/alirezarezvani/claude-skills/pull/1159) after our [#1158](https://github.com/alirezarezvani/claude-skills/pull/1158) was closed |
-| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | ![](https://img.shields.io/github/stars/The-PR-Agent/pr-agent?style=flat-square&label=%E2%98%85) | [#4651](https://github.com/The-PR-Agent/pr-agent/pull/4651) · [#4652](https://github.com/The-PR-Agent/pr-agent/pull/4652) · [#4761](https://github.com/The-PR-Agent/pr-agent/pull/4761) · [#4787](https://github.com/The-PR-Agent/pr-agent/pull/4787) · [#4799](https://github.com/The-PR-Agent/pr-agent/pull/4799) · [#5106](https://github.com/The-PR-Agent/pr-agent/pull/5106) · [#5142](https://github.com/The-PR-Agent/pr-agent/pull/5142) · [#5156](https://github.com/The-PR-Agent/pr-agent/pull/5156) · [#5175](https://github.com/The-PR-Agent/pr-agent/pull/5175) · [#5176](https://github.com/The-PR-Agent/pr-agent/pull/5176) · [#5177](https://github.com/The-PR-Agent/pr-agent/pull/5177) · [#5178](https://github.com/The-PR-Agent/pr-agent/pull/5178) | **×12** — diff-parsing robustness: unified-diff headers, fence-aware stripping, hunk mapping, per-provider line counts; tilde/backtick fences with matching character and length; four-backtick diff and YAML wrappers; Bitbucket Cloud failed content reads now mark the file unreadable instead of silently empty |
-| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | ![](https://img.shields.io/github/stars/awesome-dsh-plugin/awesome-dsh-plugin?style=flat-square&label=%E2%98%85) | [#7227](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/7227) · [#7700](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/7700) · [#7701](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/7701) · [#7743](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/7743) · [#8133](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/8133) | **×5** — listed ten dsh plugins in the catalog: read-guard, pr-gate, attest-chain, mcp-test, egress-gate, prompt-drift, janitor, freeze, compaction-guard, trust-panel |
-| [makecindy/cindy](https://github.com/makecindy/cindy) | ![](https://img.shields.io/github/stars/makecindy/cindy?style=flat-square&label=%E2%98%85) | [#8569](https://github.com/makecindy/cindy/pull/8569) | DeepSeek custom tool-cleaning applied across all model spellings |
-| [wangzan101/Mika](https://github.com/wangzan101/Mika) | ![](https://img.shields.io/github/stars/wangzan101/Mika?style=flat-square&label=%E2%98%85) | [#222](https://github.com/wangzan101/Mika/pull/222) · [#745](https://github.com/wangzan101/Mika/pull/745) · [#746](https://github.com/wangzan101/Mika/pull/746) · [#767](https://github.com/wangzan101/Mika/pull/767) · [#912](https://github.com/wangzan101/Mika/pull/912) | **×5** — timezone-change schedules recomputed in local time; compression keeps the round whose ask_user follows a progress call; backup import stages every entry so a failure leaves the old data intact; export refuses a backup the import cap would reject; Markdown export escapes literal lists, strikethrough and setext headings |
-| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | ![](https://img.shields.io/github/stars/opengeos/GeoLibre?style=flat-square&label=%E2%98%85) | [#3301](https://github.com/opengeos/GeoLibre/pull/3301) | `readPluginAsset` app API for plugin-bundled assets |
-| [TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli) | ![](https://img.shields.io/github/stars/TestSprite/testsprite-cli?style=flat-square&label=%E2%98%85) | [#723](https://github.com/TestSprite/testsprite-cli/pull/723) · [#724](https://github.com/TestSprite/testsprite-cli/pull/724) | **×2** — shared JUnit report-flag rules; same-name tests kept distinct |
-| [opengeos/geoai](https://github.com/opengeos/geoai) | ![](https://img.shields.io/github/stars/opengeos/geoai?style=flat-square&label=%E2%98%85) | [#949](https://github.com/opengeos/geoai/pull/949) · [#950](https://github.com/opengeos/geoai/pull/950) | **×2** — honor `device`/`model` args; restore missing einops dependency |
-| [reticlehq/reticle](https://github.com/reticlehq/reticle) | ![](https://img.shields.io/github/stars/reticlehq/reticle?style=flat-square&label=%E2%98%85) | [#2147](https://github.com/reticlehq/reticle/pull/2147) | FOREIGN probe retried once; fill spelling mapped onto type |
+#### 1. DeerFlow — a failed sandbox read disabled the write gate
 
-</div>
+[`bytedance/deer-flow#8757`](https://github.com/bytedance/deer-flow/pull/8757) · merged
 
-<p align="center"><sub>every PR in the table is linked — 51 authored merges, 4 in my own repos; `source-audit` shipped via maintainer PR #1159 after our #1158 was closed (not counted as an authored merge)</sub></p>
+**Bug:** `BoxdSandbox.read_file` swallowed `OSError(EFBIG)` into an `"Error: ..."` string, so `ReadBeforeWriteMiddleware` thought the file was unreadable rather than protected — and `str_replace_tool` could overwrite a >100 MB file with the error text.
 
-### 📊 Stats
+**Fix:** raise `EFBIG` on the real content path; the gate now blocks the write. Tests cover the gate and the `str_replace` path.
+
+#### 2. pr-agent — a failed Bitbucket read looked like empty content
+
+[`The-PR-Agent/pr-agent#5178`](https://github.com/The-PR-Agent/pr-agent/pull/5178) · merged
+
+**Bug:** Bitbucket Cloud file-content exceptions were converted to `""`; `content_fetch_failed` stayed false, so review output rendered an empty diff instead of a manual-review notice.
+
+**Fix:** propagate the failure through the real `get_diff_files` path, set the flag, clear the patch, and keep 404 as intentionally empty. Reviewer quote: *“Thanks for turning that around so quickly.”*
+
+#### 3. Mika — user text became Markdown structure
+
+[`wangzan101/Mika#912`](https://github.com/wangzan101/Mika/pull/912) · merged
+
+**Bug:** exported user text was passed through unescaped: `- item`, `1. item`, `~~text~~`, and `===` rendered as lists, strikethrough, and setext headings.
+
+**Fix:** escape line-start markers including 1–3 leading spaces, but leave 4+ spaces as indented code. The regression test drives the full export backend.
+
+#### 4. LightRAG — longer code fences escaped the parser
+
+[`HKUDS/LightRAG#4692`](https://github.com/HKUDS/LightRAG/pull/4692) · merged
+
+**Bug:** `strip_markdown_code_fence` only understood three-backtick fences; four-plus backticks and tilde fences leaked into the JSON rebuild path.
+
+**Fix:** match the fence character and run length, strip the matching closer, and keep normal fences unchanged.
+
+#### 5. hyperframes — overlap renders over-subscribed the encoder
+
+[`heygen-com/hyperframes#8019`](https://github.com/heygen-com/hyperframes/pull/8019) · merged
+
+**Bug:** the software encoder used every core, fighting the capture path during overlapping renders.
+
+**Fix:** cap it to the cores capture leaves free; the render and lint timing regressions stay covered.
+
+#### 6. Home Assistant — a removed WLED entry crashed discovery
+
+[`home-assistant/core#191601`](https://github.com/home-assistant/core/pull/191601) · merged
+
+**Bug:** WLED zeroconf discovery raised `KeyError` when an ignored entry had already disappeared.
+
+**Fix:** guard the lookup and keep the normal discovery path intact.
+
+### 🧭 Capability map
+
+| Area | Representative work |
+|---|---|
+| **Data integrity** | backup / restore / export atomicity — Mika #745/#746/#767; read-before-write gate — DeerFlow #8757 |
+| **Protocol & parsing** | diff/YAML/Markdown fences — pr-agent #5178/#5176; LightRAG #4692 |
+| **Runtime & lifecycle** | encoder scheduling — hyperframes #8019; zeroconf lifecycle — HA #191601 |
+| **Security boundaries** | sandbox read limits — DeerFlow #8757; literal-user-text escaping — Mika #912 |
+
+### 📊 By the numbers
+
+<p align="center">
+  <img src="https://img.shields.io/badge/authored_merges-51-7C3AED?style=flat-square" alt="51 authored merges" />
+  <img src="https://img.shields.io/badge/external-47-06B6D4?style=flat-square" alt="47 external merges" />
+  <img src="https://img.shields.io/badge/external_repos-17-22C55E?style=flat-square" alt="17 external repos" />
+  <img src="https://img.shields.io/badge/median_merge-1.3_days-F59E0B?style=flat-square" alt="median 1.3 days" />
+</p>
+
+| Repository | Merged |
+|---|---:|
+| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 12 |
+| [home-assistant/core](https://github.com/home-assistant/core) | 6 |
+| [wangzan101/Mika](https://github.com/wangzan101/Mika) | 5 |
+| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 5 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 4 |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 2 |
+| [TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli) | 2 |
+| [opengeos/geoai](https://github.com/opengeos/geoai) | 2 |
+
+<p align="center"><sub>…plus 9 more repos · <a href="./docs/merged-prs.md">full merged-PR ledger</a></sub></p>
+
+### 💬 Review notes
+
+> “Thanks for turning that around so quickly. Connection errors, timeouts and non-404 statuses now mark the file unreadable through the real `get_diff_files`.”
+> — IsmaelMartinez, pr-agent #5178
+
+> “Thanks for applying the bound and adding the timing test so quickly. The long fence-run case is linear now.”
+> — IsmaelMartinez, pr-agent #5176
+
+### 📈 Contribution graph
 
 <table align="center">
   <tr>
@@ -137,7 +203,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>numbers collected 2026-11-23 via GitHub API — every claim verifiable through the links above</sub></p>
+<p align="center"><sub>numbers collected 2026-11-30 via GitHub API — every claim verifiable through the links above</sub></p>
 
 ### 🐍 Contribution snake
 

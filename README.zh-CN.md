@@ -16,6 +16,9 @@
   <img src="https://img.shields.io/badge/%E8%87%AA%E5%BB%BA%E4%BB%93%E5%BA%93-50-7C3AED?style=flat-square&logo=github&logoColor=white" alt="repos" />
   <img src="https://img.shields.io/badge/awesome_dsh_plugin-10_plugins_%C2%B7_24.5k%E2%98%85-22C55E?style=flat-square" alt="awesome" />
   <img src="https://img.shields.io/badge/%E5%90%88%E8%BF%9B-526k%2B%E2%98%85_%E5%BC%80%E6%BA%90-06B6D4?style=flat-square" alt="reach" />
+  <img src="https://img.shields.io/badge/%E5%90%88%E5%B9%B6_PRs-51-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-17-06B6D4?style=flat-square" alt="external repos" />
+  <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3d-22C55E?style=flat-square" alt="median merge" />
 </p>
 
 <p align="center">
@@ -90,35 +93,98 @@
 
 </div>
 
-### 🏆 合并记录
+### 🏆 精选修复
 
-<div align="center">
+<p align="center"><sub>六个合并修复，展示工作形状——每个链接都指向真实 PR。</sub></p>
 
-| 仓库 | ★ | PRs | 修了什么 |
-|:---:|:-:|:-:|:---:|
-| [home-assistant/core](https://github.com/home-assistant/core) | ![](https://img.shields.io/github/stars/home-assistant/core?style=flat-square&label=%E2%98%85) | [#190963](https://github.com/home-assistant/core/pull/190963) · [#191537](https://github.com/home-assistant/core/pull/191537) · [#189882](https://github.com/home-assistant/core/pull/189882) · [#189876](https://github.com/home-assistant/core/pull/189876) · [#189635](https://github.com/home-assistant/core/pull/189635) · [#191601](https://github.com/home-assistant/core/pull/191601) | **×6** — tplink_omada 传感器崩溃修复、WeatherFlow 实体卡死、诊断信息 PSK 脱敏、imou 发现匹配器、WLED zeroconf 对 ignored entry 抛 KeyError |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | ![](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square&label=%E2%98%85) | [#8019](https://github.com/heygen-com/hyperframes/pull/8019) · [#8032](https://github.com/heygen-com/hyperframes/pull/8032) · [#8037](https://github.com/heygen-com/hyperframes/pull/8037) · [#8133](https://github.com/heygen-com/hyperframes/pull/8133) | **×4** — overlap 编码器线程限制在空闲核(#7458);lint 时间解析钳负值 `data-start`(#8031)、跳过运行时解析的 mount 起点而非虚构空白尾(#8036) |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | ![](https://img.shields.io/github/stars/headroomlabs-ai/headroom?style=flat-square&label=%E2%98%85) | [#4875](https://github.com/headroomlabs-ai/headroom/pull/4875) · [#4904](https://github.com/headroomlabs-ai/headroom/pull/4904) | **×2** — 无损表格不再把长得像 JSON 容器的字符串强行转换(#4874);同一 WS handle 重新注册时保留 relay 任务 |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ![](https://img.shields.io/github/stars/bytedance/deer-flow?style=flat-square&label=%E2%98%85) | [#8757](https://github.com/bytedance/deer-flow/pull/8757) | BoxdSandbox `read_file` 对超限文件抛 EFBIG,不再返回错误字符串,恢复读写门禁 |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ![](https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat-square&label=%E2%98%85) | [#4692](https://github.com/HKUDS/LightRAG/pull/4692) | `strip_markdown_code_fence` 支持 4+ 反引号/波浪线围栏;修复模型用长围栏包 JSON 时 rebuild 死锁 |
-| [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | ![](https://img.shields.io/github/stars/google-deepmind/mujoco?style=flat-square&label=%E2%98%85) | [#3818](https://github.com/google-deepmind/mujoco/pull/3818) | `rollout` 接受 `MjData` 序列,不再只接受 list(#3817) |
-| [cline/cline](https://github.com/cline/cline) | ![](https://img.shields.io/github/stars/cline/cline?style=flat-square&label=%E2%98%85) | [#15520](https://github.com/cline/cline/pull/15520) | 会话重置时清空流式 reasoning 文本(VSCode) |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | ![](https://img.shields.io/github/stars/BerriAI/litellm?style=flat-square&label=%E2%98%85) | [#50249](https://github.com/BerriAI/litellm/pull/50249) | Cohere embeddings 忽略 `COHERE_API_BASE`(rerank 却遵守);chat 端点映射到同 host 的 `/v2/embed`,显式 `api_base` 原样透传 |
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | ![](https://img.shields.io/github/stars/alirezarezvani/claude-skills?style=flat-square&label=%E2%98%85) | [#1145](https://github.com/alirezarezvani/claude-skills/pull/1145) | `readme-polish`(按仓库生态校准 README 升级 + 确定性 lint 门禁);`source-audit` 经维护者 PR [#1159](https://github.com/alirezarezvani/claude-skills/pull/1159) 落地,我们的 [#1158](https://github.com/alirezarezvani/claude-skills/pull/1158) 已关闭 |
-| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | ![](https://img.shields.io/github/stars/The-PR-Agent/pr-agent?style=flat-square&label=%E2%98%85) | [#4651](https://github.com/The-PR-Agent/pr-agent/pull/4651) · [#4652](https://github.com/The-PR-Agent/pr-agent/pull/4652) · [#4761](https://github.com/The-PR-Agent/pr-agent/pull/4761) · [#4787](https://github.com/The-PR-Agent/pr-agent/pull/4787) · [#4799](https://github.com/The-PR-Agent/pr-agent/pull/4799) · [#5106](https://github.com/The-PR-Agent/pr-agent/pull/5106) · [#5142](https://github.com/The-PR-Agent/pr-agent/pull/5142) · [#5156](https://github.com/The-PR-Agent/pr-agent/pull/5156) · [#5175](https://github.com/The-PR-Agent/pr-agent/pull/5175) · [#5176](https://github.com/The-PR-Agent/pr-agent/pull/5176) · [#5177](https://github.com/The-PR-Agent/pr-agent/pull/5177) · [#5178](https://github.com/The-PR-Agent/pr-agent/pull/5178) | **×12** — diff 解析稳健性:unified-diff 文件头、忽略围栏的剥离、hunk 映射、各 provider 行数统计;波浪线/反引号围栏按字符与长度匹配;四反引号 diff 与 YAML 包装;Bitbucket Cloud 文件内容读取失败时标记为不可读 |
-| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | ![](https://img.shields.io/github/stars/awesome-dsh-plugin/awesome-dsh-plugin?style=flat-square&label=%E2%98%85) | [#7227](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/7227) · [#7700](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/7700) · [#7701](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/7701) · [#7743](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/7743) · [#8133](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/8133) | **×5** — 在目录中收录 10 个 dsh 插件:read-guard、pr-gate、attest-chain、mcp-test、egress-gate、prompt-drift、janitor、freeze、compaction-guard、trust-panel |
-| [makecindy/cindy](https://github.com/makecindy/cindy) | ![](https://img.shields.io/github/stars/makecindy/cindy?style=flat-square&label=%E2%98%85) | [#8569](https://github.com/makecindy/cindy/pull/8569) | DeepSeek 自定义工具清洗覆盖所有型号拼写 |
-| [wangzan101/Mika](https://github.com/wangzan101/Mika) | ![](https://img.shields.io/github/stars/wangzan101/Mika?style=flat-square&label=%E2%98%85) | [#222](https://github.com/wangzan101/Mika/pull/222) · [#745](https://github.com/wangzan101/Mika/pull/745) · [#746](https://github.com/wangzan101/Mika/pull/746) · [#767](https://github.com/wangzan101/Mika/pull/767) · [#912](https://github.com/wangzan101/Mika/pull/912) | **×5** — 改时区后按当地时间重算计划;压缩时保留「进度调用之后才是 ask_user」的那一轮;备份导入先全量 staging,失败不破坏旧数据;导出拒绝超过导入上限的备份;Markdown 导出转义用户原文中的列表、删除线与 setext 标题 |
-| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | ![](https://img.shields.io/github/stars/opengeos/GeoLibre?style=flat-square&label=%E2%98%85) | [#3301](https://github.com/opengeos/GeoLibre/pull/3301) | 新增 `readPluginAsset` app API,供插件自带资源读取 |
-| [TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli) | ![](https://img.shields.io/github/stars/TestSprite/testsprite-cli?style=flat-square&label=%E2%98%85) | [#723](https://github.com/TestSprite/testsprite-cli/pull/723) · [#724](https://github.com/TestSprite/testsprite-cli/pull/724) | **×2** — 统一 JUnit 报告参数规则;同名测试保持区分 |
-| [opengeos/geoai](https://github.com/opengeos/geoai) | ![](https://img.shields.io/github/stars/opengeos/geoai?style=flat-square&label=%E2%98%85) | [#949](https://github.com/opengeos/geoai/pull/949) · [#950](https://github.com/opengeos/geoai/pull/950) | **×2** — 尊重 `device`/`model` 参数;补回缺失的 einops 依赖 |
-| [reticlehq/reticle](https://github.com/reticlehq/reticle) | ![](https://img.shields.io/github/stars/reticlehq/reticle?style=flat-square&label=%E2%98%85) | [#2147](https://github.com/reticlehq/reticle/pull/2147) | FOREIGN 探测失败重试一次;fill 拼写映射到正确类型 |
+#### 1. DeerFlow —— 沙箱读取失败反而绕过了写入门禁
 
-</div>
+[`bytedance/deer-flow#8757`](https://github.com/bytedance/deer-flow/pull/8757) · 已合并
 
-<p align="center"><sub>表内每条 PR 都带链接;累计 51 条作者合并,其中 4 条在自有仓库;`source-audit` 经维护者 PR #1159 落地,我们的 #1158 已关闭,不计入作者合并</sub></p>
+**Bug：**`BoxdSandbox.read_file` 把 `OSError(EFBIG)` 吞成 `"Error: ..."` 字符串，`ReadBeforeWriteMiddleware` 把“读不了”当成可放行，`str_replace_tool` 甚至能把超过 100 MB 的文件覆写成错误文本。
+
+**修复：**在真实读取路径上抛 `EFBIG`，门禁改为阻断写入；测试覆盖门禁和 `str_replace` 路径。
+
+#### 2. pr-agent —— Bitbucket 读取失败被当成空内容
+
+[`The-PR-Agent/pr-agent#5178`](https://github.com/The-PR-Agent/pr-agent/pull/5178) · 已合并
+
+**Bug：**Bitbucket Cloud 文件内容异常被转成 `""`，`content_fetch_failed` 仍是 false，review 输出显示空 diff，而不是“无法读取，请人工检查”。
+
+**修复：**通过真实 `get_diff_files` 路径传播失败、设置标志、清空 patch；404 仍保持“空文件”语义。维护者评价：*“Thanks for turning that around so quickly.”*
+
+#### 3. Mika —— 用户原文被渲染成 Markdown 结构
+
+[`wangzan101/Mika#912`](https://github.com/wangzan101/Mika/pull/912) · 已合并
+
+**Bug：**导出的用户原文没有转义，`- item`、`1. item`、`~~text~~`、`===` 会变成列表、删除线和 setext 标题。
+
+**修复：**转义行首标记，覆盖 1–3 个前导空格；4 个以上空格保留为缩进代码块。回归测试走完整导出后端。
+
+#### 4. LightRAG —— 更长代码围栏逃过了解析
+
+[`HKUDS/LightRAG#4692`](https://github.com/HKUDS/LightRAG/pull/4692) · 已合并
+
+**Bug：**`strip_markdown_code_fence` 只认三反引号围栏，四反引号以上的反引号/波浪线围栏进入 JSON 重建路径。
+
+**修复：**按围栏字符和长度匹配，只剥离匹配的闭合围栏，普通围栏行为不变。
+
+#### 5. hyperframes —— 重叠渲染抢占编码器核心
+
+[`heygen-com/hyperframes#8019`](https://github.com/heygen-com/hyperframes/pull/8019) · 已合并
+
+**Bug：**软件编码器用满所有核心，与重叠渲染的采集路径争抢资源。
+
+**修复：**只使用采集后剩余的核心；渲染与 lint timing 回归测试保留。
+
+#### 6. Home Assistant —— WLED 条目消失导致发现崩溃
+
+[`home-assistant/core#191601`](https://github.com/home-assistant/core/pull/191601) · 已合并
+
+**Bug：**WLED zeroconf 发现遇到已被忽略、且已从数据源消失的条目时抛 `KeyError`。
+
+**修复：**查表前校验存在性，正常发现路径不变。
+
+### 🧭 能力地图
+
+| 方向 | 代表工作 |
+|---|---|
+| **数据完整性** | 备份/恢复/导出原子性 —— Mika #745/#746/#767；读写门禁 —— DeerFlow #8757 |
+| **协议与解析** | diff/YAML/Markdown 围栏 —— pr-agent #5178/#5176；LightRAG #4692 |
+| **运行时与生命周期** | 编码器调度 —— hyperframes #8019；zeroconf 生命周期 —— HA #191601 |
+| **安全边界** | 沙箱读取上限 —— DeerFlow #8757；用户原文转义 —— Mika #912 |
 
 ### 📊 数据
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E5%90%88%E5%B9%B6-51-7C3AED?style=flat-square" alt="51 authored merges" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8-47-06B6D4?style=flat-square" alt="47 external merges" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-17-22C55E?style=flat-square" alt="17 external repos" />
+  <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3_%E5%A4%A9-F59E0B?style=flat-square" alt="median 1.3 days" />
+</p>
+
+| 仓库 | 合并数 |
+|---|---:|
+| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 12 |
+| [home-assistant/core](https://github.com/home-assistant/core) | 6 |
+| [wangzan101/Mika](https://github.com/wangzan101/Mika) | 5 |
+| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 5 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 4 |
+| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 2 |
+| [TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli) | 2 |
+| [opengeos/geoai](https://github.com/opengeos/geoai) | 2 |
+
+<p align="center"><sub>另有 9 个仓库 · <a href="./docs/merged-prs.md">完整合并台账</a></sub></p>
+
+### 💬 Review 摘录
+
+> “Thanks for turning that around so quickly. Connection errors, timeouts and non-404 statuses now mark the file unreadable through the real `get_diff_files`.”
+> —— IsmaelMartinez, pr-agent #5178
+
+> “Thanks for applying the bound and adding the timing test so quickly. The long fence-run case is linear now.”
+> —— IsmaelMartinez, pr-agent #5176
+
+### 📈 贡献曲线
 
 <table align="center">
   <tr>
@@ -137,7 +203,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>数字采集于 2026-11-23 GitHub API · 每一条都能点开上面的链接验证</sub></p>
+<p align="center"><sub>数字采集于 2026-11-30 GitHub API · 每一条都能点开上面的链接验证</sub></p>
 
 ### 🐍 贡献蛇
 
