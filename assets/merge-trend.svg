@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Merged PRs by month: October 8, November 43, total 51">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="279" rx="16" fill="url(#bg)" stroke="#30363d"/>
+
+  <text x="32" y="42" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#c9d1d9">MERGED PRs · OCT → NOV 2026</text>
+  <text x="32" y="66" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">51 authored merges · 47 external · 4 own</text>
+  <line x1="32" y1="82" x2="868" y2="82" stroke="#30363d"/>
+  <text x="160" y="258" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">OCT</text>
+  <text x="440" y="258" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e" text-anchor="middle">NOV</text>
+  <rect x="100" y="146" width="120" height="100" rx="8" fill="#7c3aed" opacity="0.85"/>
+  <rect x="380" y="102" width="120" height="144" rx="8" fill="#06b6d4" opacity="0.9"/>
+  <text x="160" y="136" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+  <text x="440" y="92" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">43</text>
+  <text x="640" y="120" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="url(#accent)">51</text>
+  <text x="640" y="144" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">total merged</text>
+  <text x="640" y="166" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">17 external repos</text>
+
+</svg>

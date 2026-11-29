@@ -105,6 +105,8 @@
 
 **修复：**在真实读取路径上抛 `EFBIG`，门禁改为阻断写入；测试覆盖门禁和 `str_replace` 路径。
 
+<p align="center"><img src="assets/case-deerflow.svg" width="720" alt="DeerFlow EFBIG / write gate" /></p>
+
 #### 2. pr-agent —— Bitbucket 读取失败被当成空内容
 
 [`The-PR-Agent/pr-agent#5178`](https://github.com/The-PR-Agent/pr-agent/pull/5178) · 已合并
@@ -112,6 +114,8 @@
 **Bug：**Bitbucket Cloud 文件内容异常被转成 `""`，`content_fetch_failed` 仍是 false，review 输出显示空 diff，而不是“无法读取，请人工检查”。
 
 **修复：**通过真实 `get_diff_files` 路径传播失败、设置标志、清空 patch；404 仍保持“空文件”语义。维护者评价：*“Thanks for turning that around so quickly.”*
+
+<p align="center"><img src="assets/case-bitbucket.svg" width="720" alt="Bitbucket content fetch" /></p>
 
 #### 3. Mika —— 用户原文被渲染成 Markdown 结构
 
@@ -121,6 +125,8 @@
 
 **修复：**转义行首标记，覆盖 1–3 个前导空格；4 个以上空格保留为缩进代码块。回归测试走完整导出后端。
 
+<p align="center"><img src="assets/case-mika.svg" width="720" alt="Mika Markdown escaping" /></p>
+
 #### 4. LightRAG —— 更长代码围栏逃过了解析
 
 [`HKUDS/LightRAG#4692`](https://github.com/HKUDS/LightRAG/pull/4692) · 已合并
@@ -128,6 +134,8 @@
 **Bug：**`strip_markdown_code_fence` 只认三反引号围栏，四反引号以上的反引号/波浪线围栏进入 JSON 重建路径。
 
 **修复：**按围栏字符和长度匹配，只剥离匹配的闭合围栏，普通围栏行为不变。
+
+<p align="center"><img src="assets/case-lightrag.svg" width="720" alt="LightRAG fence parsing" /></p>
 
 #### 5. hyperframes —— 重叠渲染抢占编码器核心
 
@@ -137,6 +145,8 @@
 
 **修复：**只使用采集后剩余的核心；渲染与 lint timing 回归测试保留。
 
+<p align="center"><img src="assets/case-hyperframes.svg" width="720" alt="hyperframes encoder cores" /></p>
+
 #### 6. Home Assistant —— WLED 条目消失导致发现崩溃
 
 [`home-assistant/core#191601`](https://github.com/home-assistant/core/pull/191601) · 已合并
@@ -144,6 +154,8 @@
 **Bug：**WLED zeroconf 发现遇到已被忽略、且已从数据源消失的条目时抛 `KeyError`。
 
 **修复：**查表前校验存在性，正常发现路径不变。
+
+<p align="center"><img src="assets/case-ha.svg" width="720" alt="Home Assistant WLED discovery" /></p>
 
 ### 🧭 能力地图
 
@@ -154,6 +166,14 @@
 | **运行时与生命周期** | 编码器调度 —— hyperframes #8019；zeroconf 生命周期 —— HA #191601 |
 | **安全边界** | 沙箱读取上限 —— DeerFlow #8757；用户原文转义 —— Mika #912 |
 
+### 🧬 Bug classes
+
+<p align="center"><img src="assets/bug-classes.svg" width="900" alt="Bug classes: sandbox, backup, fences, YAML, Markdown, lifecycle, adapters, security, protocol, export, discovery, timezone" /></p>
+
+### 📈 Merge trend
+
+<p align="center"><img src="assets/merge-trend.svg" width="900" alt="Merged PRs by month: October 8, November 43, total 51" /></p>
+
 ### 📊 数据
 
 <p align="center">
@@ -163,16 +183,19 @@
   <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3_%E5%A4%A9-F59E0B?style=flat-square" alt="median 1.3 days" />
 </p>
 
-| 仓库 | 合并数 |
-|---|---:|
-| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 12 |
-| [home-assistant/core](https://github.com/home-assistant/core) | 6 |
-| [wangzan101/Mika](https://github.com/wangzan101/Mika) | 5 |
-| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 5 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 4 |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 2 |
-| [TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli) | 2 |
-| [opengeos/geoai](https://github.com/opengeos/geoai) | 2 |
+<table align="center">
+  <thead><tr><th align="center">仓库</th><th align="center">合并数</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://github.com/The-PR-Agent/pr-agent">The-PR-Agent/pr-agent</a></td><td align="center">12</td></tr>
+    <tr><td><a href="https://github.com/home-assistant/core">home-assistant/core</a></td><td align="center">6</td></tr>
+    <tr><td><a href="https://github.com/wangzan101/Mika">wangzan101/Mika</a></td><td align="center">5</td></tr>
+    <tr><td><a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin">awesome-dsh-plugin</a></td><td align="center">5</td></tr>
+    <tr><td><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></td><td align="center">4</td></tr>
+    <tr><td><a href="https://github.com/headroomlabs-ai/headroom">headroomlabs-ai/headroom</a></td><td align="center">2</td></tr>
+    <tr><td><a href="https://github.com/TestSprite/testsprite-cli">TestSprite/testsprite-cli</a></td><td align="center">2</td></tr>
+    <tr><td><a href="https://github.com/opengeos/geoai">opengeos/geoai</a></td><td align="center">2</td></tr>
+  </tbody>
+</table>
 
 <p align="center"><sub>另有 9 个仓库 · <a href="./docs/merged-prs.md">完整合并台账</a></sub></p>
 

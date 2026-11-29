@@ -105,6 +105,8 @@
 
 **Fix:** raise `EFBIG` on the real content path; the gate now blocks the write. Tests cover the gate and the `str_replace` path.
 
+<p align="center"><img src="assets/case-deerflow.svg" width="720" alt="DeerFlow EFBIG / write gate" /></p>
+
 #### 2. pr-agent — a failed Bitbucket read looked like empty content
 
 [`The-PR-Agent/pr-agent#5178`](https://github.com/The-PR-Agent/pr-agent/pull/5178) · merged
@@ -112,6 +114,8 @@
 **Bug:** Bitbucket Cloud file-content exceptions were converted to `""`; `content_fetch_failed` stayed false, so review output rendered an empty diff instead of a manual-review notice.
 
 **Fix:** propagate the failure through the real `get_diff_files` path, set the flag, clear the patch, and keep 404 as intentionally empty. Reviewer quote: *“Thanks for turning that around so quickly.”*
+
+<p align="center"><img src="assets/case-bitbucket.svg" width="720" alt="Bitbucket content fetch" /></p>
 
 #### 3. Mika — user text became Markdown structure
 
@@ -121,6 +125,8 @@
 
 **Fix:** escape line-start markers including 1–3 leading spaces, but leave 4+ spaces as indented code. The regression test drives the full export backend.
 
+<p align="center"><img src="assets/case-mika.svg" width="720" alt="Mika Markdown escaping" /></p>
+
 #### 4. LightRAG — longer code fences escaped the parser
 
 [`HKUDS/LightRAG#4692`](https://github.com/HKUDS/LightRAG/pull/4692) · merged
@@ -128,6 +134,8 @@
 **Bug:** `strip_markdown_code_fence` only understood three-backtick fences; four-plus backticks and tilde fences leaked into the JSON rebuild path.
 
 **Fix:** match the fence character and run length, strip the matching closer, and keep normal fences unchanged.
+
+<p align="center"><img src="assets/case-lightrag.svg" width="720" alt="LightRAG fence parsing" /></p>
 
 #### 5. hyperframes — overlap renders over-subscribed the encoder
 
@@ -137,6 +145,8 @@
 
 **Fix:** cap it to the cores capture leaves free; the render and lint timing regressions stay covered.
 
+<p align="center"><img src="assets/case-hyperframes.svg" width="720" alt="hyperframes encoder cores" /></p>
+
 #### 6. Home Assistant — a removed WLED entry crashed discovery
 
 [`home-assistant/core#191601`](https://github.com/home-assistant/core/pull/191601) · merged
@@ -144,6 +154,8 @@
 **Bug:** WLED zeroconf discovery raised `KeyError` when an ignored entry had already disappeared.
 
 **Fix:** guard the lookup and keep the normal discovery path intact.
+
+<p align="center"><img src="assets/case-ha.svg" width="720" alt="Home Assistant WLED discovery" /></p>
 
 ### 🧭 Capability map
 
@@ -154,6 +166,14 @@
 | **Runtime & lifecycle** | encoder scheduling — hyperframes #8019; zeroconf lifecycle — HA #191601 |
 | **Security boundaries** | sandbox read limits — DeerFlow #8757; literal-user-text escaping — Mika #912 |
 
+### 🧬 Bug classes
+
+<p align="center"><img src="assets/bug-classes.svg" width="900" alt="Bug classes: sandbox, backup, fences, YAML, Markdown, lifecycle, adapters, security, protocol, export, discovery, timezone" /></p>
+
+### 📈 Merge trend
+
+<p align="center"><img src="assets/merge-trend.svg" width="900" alt="Merged PRs by month: October 8, November 43, total 51" /></p>
+
 ### 📊 By the numbers
 
 <p align="center">
@@ -163,16 +183,19 @@
   <img src="https://img.shields.io/badge/median_merge-1.3_days-F59E0B?style=flat-square" alt="median 1.3 days" />
 </p>
 
-| Repository | Merged |
-|---|---:|
-| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 12 |
-| [home-assistant/core](https://github.com/home-assistant/core) | 6 |
-| [wangzan101/Mika](https://github.com/wangzan101/Mika) | 5 |
-| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 5 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 4 |
-| [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 2 |
-| [TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli) | 2 |
-| [opengeos/geoai](https://github.com/opengeos/geoai) | 2 |
+<table align="center">
+  <thead><tr><th align="center">Repository</th><th align="center">Merged</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://github.com/The-PR-Agent/pr-agent">The-PR-Agent/pr-agent</a></td><td align="center">12</td></tr>
+    <tr><td><a href="https://github.com/home-assistant/core">home-assistant/core</a></td><td align="center">6</td></tr>
+    <tr><td><a href="https://github.com/wangzan101/Mika">wangzan101/Mika</a></td><td align="center">5</td></tr>
+    <tr><td><a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin">awesome-dsh-plugin</a></td><td align="center">5</td></tr>
+    <tr><td><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></td><td align="center">4</td></tr>
+    <tr><td><a href="https://github.com/headroomlabs-ai/headroom">headroomlabs-ai/headroom</a></td><td align="center">2</td></tr>
+    <tr><td><a href="https://github.com/TestSprite/testsprite-cli">TestSprite/testsprite-cli</a></td><td align="center">2</td></tr>
+    <tr><td><a href="https://github.com/opengeos/geoai">opengeos/geoai</a></td><td align="center">2</td></tr>
+  </tbody>
+</table>
 
 <p align="center"><sub>…plus 9 more repos · <a href="./docs/merged-prs.md">full merged-PR ledger</a></sub></p>
 

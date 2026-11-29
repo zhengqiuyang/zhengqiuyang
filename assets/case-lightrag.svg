@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="92" viewBox="0 0 720 92" role="img" aria-label="4-backtick fence leaked -&gt; match char + length → strip">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="719" height="91" rx="16" fill="url(#bg)" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="719" height="91" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="20" y="24" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#ff7b72" letter-spacing="1">BEFORE</text>
+  <text x="20" y="48" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#ffa198">4-backtick fence leaked</text>
+  <text x="300" y="50" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#7c3aed">→</text>
+  <text x="340" y="24" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#3fb950" letter-spacing="1">AFTER</text>
+  <text x="340" y="48" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#7ee787">match char + length → strip</text>
+
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Bug classes: sandbox, backup, fences, YAML, Markdown, lifecycle, adapters, security, protocol, export, discovery, timezone">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="199" rx="16" fill="url(#bg)" stroke="#30363d"/>
+  <text x="32" y="30" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#c9d1d9">BUG CLASSES I LOOK FOR</text>
+  <text x="32" y="52" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">structural, not cosmetic</text>
+<rect x="52" y="26" width="92" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="98.0" y="48" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">sandbox</text>
+<rect x="170" y="26" width="82" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="211.0" y="48" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">backup</text>
+<rect x="270" y="26" width="82" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="311.0" y="48" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">fences</text>
+<rect x="370" y="26" width="62" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="401.0" y="48" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">YAML</text>
+<rect x="472" y="26" width="102" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="523.0" y="48" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">Markdown</text>
+<rect x="600" y="26" width="112" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="656.0" y="48" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">lifecycle</text>
+<rect x="60" y="86" width="102" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="111.0" y="108" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">adapters</text>
+<rect x="190" y="86" width="102" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="241.0" y="108" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">security</text>
+<rect x="330" y="86" width="102" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="381.0" y="108" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">protocol</text>
+<rect x="455" y="86" width="82" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="496.0" y="108" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">export</text>
+<rect x="580" y="86" width="112" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="636.0" y="108" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">discovery</text>
+<rect x="700" y="86" width="102" height="34" rx="17" fill="#21262d" stroke="#30363d"/><text x="751.0" y="108" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9" text-anchor="middle">timezone</text>
+  <text x="32" y="178" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">red/green proof · upstream compensation check · collision before code</text>
+
+</svg>
