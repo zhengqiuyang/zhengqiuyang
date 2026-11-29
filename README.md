@@ -166,14 +166,6 @@
 | **Runtime & lifecycle** | encoder scheduling — hyperframes #8019; zeroconf lifecycle — HA #191601 |
 | **Security boundaries** | sandbox read limits — DeerFlow #8757; literal-user-text escaping — Mika #912 |
 
-### 🧬 Bug classes
-
-<p align="center"><img src="assets/bug-classes.svg" width="900" alt="Bug classes: sandbox, backup, fences, YAML, Markdown, lifecycle, adapters, security, protocol, export, discovery, timezone" /></p>
-
-### 📈 Merge trend
-
-<p align="center"><img src="assets/merge-trend.svg" width="900" alt="Merged PRs by month: October 8, November 43, total 51" /></p>
-
 ### 📊 By the numbers
 
 <p align="center">
@@ -198,14 +190,6 @@
 </table>
 
 <p align="center"><sub>…plus 9 more repos · <a href="./docs/merged-prs.md">full merged-PR ledger</a></sub></p>
-
-### 💬 Review notes
-
-> “Thanks for turning that around so quickly. Connection errors, timeouts and non-404 statuses now mark the file unreadable through the real `get_diff_files`.”
-> — IsmaelMartinez, pr-agent #5178
-
-> “Thanks for applying the bound and adding the timing test so quickly. The long fence-run case is linear now.”
-> — IsmaelMartinez, pr-agent #5176
 
 ### 📈 Contribution graph
 

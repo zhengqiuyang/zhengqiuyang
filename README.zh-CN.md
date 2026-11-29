@@ -166,14 +166,6 @@
 | **运行时与生命周期** | 编码器调度 —— hyperframes #8019；zeroconf 生命周期 —— HA #191601 |
 | **安全边界** | 沙箱读取上限 —— DeerFlow #8757；用户原文转义 —— Mika #912 |
 
-### 🧬 Bug classes
-
-<p align="center"><img src="assets/bug-classes.svg" width="900" alt="Bug classes: sandbox, backup, fences, YAML, Markdown, lifecycle, adapters, security, protocol, export, discovery, timezone" /></p>
-
-### 📈 Merge trend
-
-<p align="center"><img src="assets/merge-trend.svg" width="900" alt="Merged PRs by month: October 8, November 43, total 51" /></p>
-
 ### 📊 数据
 
 <p align="center">
@@ -198,14 +190,6 @@
 </table>
 
 <p align="center"><sub>另有 9 个仓库 · <a href="./docs/merged-prs.md">完整合并台账</a></sub></p>
-
-### 💬 Review 摘录
-
-> “Thanks for turning that around so quickly. Connection errors, timeouts and non-404 statuses now mark the file unreadable through the real `get_diff_files`.”
-> —— IsmaelMartinez, pr-agent #5178
-
-> “Thanks for applying the bound and adding the timing test so quickly. The long fence-run case is linear now.”
-> —— IsmaelMartinez, pr-agent #5176
 
 ### 📈 贡献曲线
 
