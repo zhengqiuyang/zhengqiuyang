@@ -169,8 +169,8 @@
 ### 📊 数据
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E5%90%88%E5%B9%B6-51-7C3AED?style=flat-square" alt="51 authored merges" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8-47-06B6D4?style=flat-square" alt="47 external merges" />
+  <img src="https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E5%90%88%E5%B9%B6-52-7C3AED?style=flat-square" alt="52 authored merges" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8-48-06B6D4?style=flat-square" alt="48 external merges" />
   <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-17-22C55E?style=flat-square" alt="17 external repos" />
   <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3_%E5%A4%A9-F59E0B?style=flat-square" alt="median 1.3 days" />
 </p>

@@ -1,9 +1,10 @@
 # Merged PR ledger
 
-**51 authored merges** — 47 external, 4 own repositories. Sorted by merge date.
+**52 authored merges** — 48 external, 4 own repositories. Sorted by merge date.
 
 | Merged | Repository | PR | Title |
 |---|---|---|---|
+| 2026-11-29 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | [#8758](https://github.com/bytedance/deer-flow/pull/8758) | fix(skills): reject corrupt compressed and encrypted .skill archive members with 400 |
 | 2026-11-29 | [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | [#5176](https://github.com/The-PR-Agent/pr-agent/pull/5176) | fix(yaml): recover tilde YAML blocks embedded in prose |
 | 2026-11-28 | [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | [#5177](https://github.com/The-PR-Agent/pr-agent/pull/5177) | fix(yaml): strip a dangling tilde or longer closing fence |
 | 2026-11-28 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | [#8757](https://github.com/bytedance/deer-flow/pull/8757) | fix(sandbox): raise EFBIG from BoxdSandbox.read_file for oversized files |

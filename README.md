@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/repos_built-50-7C3AED?style=flat-square&logo=github&logoColor=white" alt="repos" />
   <img src="https://img.shields.io/badge/awesome_dsh_plugin-10_plugins_%C2%B7_24.5k%E2%98%85-22C55E?style=flat-square" alt="awesome" />
   <img src="https://img.shields.io/badge/merged_into-526k%2B%E2%98%85_of_OSS-06B6D4?style=flat-square" alt="reach" />
-  <img src="https://img.shields.io/badge/merged_PRs-51-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
+  <img src="https://img.shields.io/badge/merged_PRs-52-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
   <img src="https://img.shields.io/badge/external_repos-17-06B6D4?style=flat-square" alt="external repos" />
   <img src="https://img.shields.io/badge/median_merge-1.3d-22C55E?style=flat-square" alt="median merge" />
 </p>
@@ -26,7 +26,7 @@
   <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-06B6D4?style=flat-square" alt="简体中文" /></a>
 </p>
 
-<p align="center">🧭 building deterministic agent tooling · 51 merged PRs across 17 external repos</p>
+<p align="center">🧭 building deterministic agent tooling · 52 merged PRs across 17 external repos</p>
 
 ### 🧰 Projects
 
@@ -169,8 +169,8 @@
 ### 📊 By the numbers
 
 <p align="center">
-  <img src="https://img.shields.io/badge/authored_merges-51-7C3AED?style=flat-square" alt="51 authored merges" />
-  <img src="https://img.shields.io/badge/external-47-06B6D4?style=flat-square" alt="47 external merges" />
+  <img src="https://img.shields.io/badge/authored_merges-52-7C3AED?style=flat-square" alt="52 authored merges" />
+  <img src="https://img.shields.io/badge/external-48-06B6D4?style=flat-square" alt="48 external merges" />
   <img src="https://img.shields.io/badge/external_repos-17-22C55E?style=flat-square" alt="17 external repos" />
   <img src="https://img.shields.io/badge/median_merge-1.3_days-F59E0B?style=flat-square" alt="median 1.3 days" />
 </p>
