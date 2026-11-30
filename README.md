@@ -16,8 +16,8 @@
   <img src="https://img.shields.io/badge/repos_built-50-7C3AED?style=flat-square&logo=github&logoColor=white" alt="repos" />
   <img src="https://img.shields.io/badge/awesome_dsh_plugin-10_plugins_%C2%B7_24.5k%E2%98%85-22C55E?style=flat-square" alt="awesome" />
   <img src="https://img.shields.io/badge/merged_into-526k%2B%E2%98%85_of_OSS-06B6D4?style=flat-square" alt="reach" />
-  <img src="https://img.shields.io/badge/merged_PRs-53-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
-  <img src="https://img.shields.io/badge/external_repos-18-06B6D4?style=flat-square" alt="external repos" />
+  <img src="https://img.shields.io/badge/merged_PRs-54-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
+  <img src="https://img.shields.io/badge/external_repos-19-06B6D4?style=flat-square" alt="external repos" />
   <img src="https://img.shields.io/badge/median_merge-1.3d-22C55E?style=flat-square" alt="median merge" />
 </p>
 
@@ -26,7 +26,7 @@
   <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-06B6D4?style=flat-square" alt="简体中文" /></a>
 </p>
 
-<p align="center">🧭 building deterministic agent tooling · 53 merged PRs across 17 external repos</p>
+<p align="center">🧭 building deterministic agent tooling · 54 merged PRs across 17 external repos</p>
 
 ### 🧰 Projects
 
@@ -95,7 +95,7 @@
 
 ### 🏆 Selected fixes
 
-<p align="center"><sub>Seven merged fixes that show the shape of the work — every link goes to the real PR.</sub></p>
+<p align="center"><sub>Eight merged fixes that show the shape of the work — every link goes to the real PR.</sub></p>
 
 #### 1. DeerFlow — a failed sandbox read disabled the write gate
 
@@ -168,21 +168,32 @@
 
 <p align="center"><img src="assets/case-nest.svg" width="720" alt="NestJS streamed multipart disconnect" /></p>
 
+
+#### 8. Chrome DevTools MCP — a closed telemetry pipe crashed the server
+
+[`ChromeDevTools/chrome-devtools-mcp#3651`](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3651) · merged
+
+**Bug:** `WatchdogClient.send()` caught synchronous `stdin.write()` errors, but never listened for the asynchronous `stdin` `'error'` event. A closed watchdog pipe produced `EPIPE` after the try/catch and killed the MCP server.
+
+**Fix:** attach a `stdin` error handler that drops the message; the server survives a dead watchdog. The probe reproduced the async EPIPE crash on Node 24.
+
+<p align="center"><img src="assets/case-chrome.svg" width="720" alt="Watchdog stdin EPIPE" /></p>
+
 ### 🧭 Capability map
 
 | Area | Representative work |
 |---|---|
 | **Data integrity** | backup / restore / export atomicity — Mika #745/#746/#767; read-before-write gate — DeerFlow #8757 |
 | **Protocol & parsing** | diff/YAML/Markdown fences — pr-agent #5178/#5176; LightRAG #4692 |
-| **Runtime & lifecycle** | encoder scheduling — hyperframes #8019; streamed multipart disconnect — Nest #18774; zeroconf lifecycle — HA #191601 |
+| **Runtime & lifecycle** | encoder scheduling — hyperframes #8019; streamed multipart disconnect — Nest #18774; watchdog pipe crash — chrome-devtools-mcp #3651; zeroconf lifecycle — HA #191601 |
 | **Security boundaries** | sandbox read limits — DeerFlow #8757; literal-user-text escaping — Mika #912 |
 
 ### 📊 By the numbers
 
 <p align="center">
-  <img src="https://img.shields.io/badge/authored_merges-53-7C3AED?style=flat-square" alt="53 authored merges" />
-  <img src="https://img.shields.io/badge/external-49-06B6D4?style=flat-square" alt="49 external merges" />
-  <img src="https://img.shields.io/badge/external_repos-18-22C55E?style=flat-square" alt="18 external repos" />
+  <img src="https://img.shields.io/badge/authored_merges-54-7C3AED?style=flat-square" alt="54 authored merges" />
+  <img src="https://img.shields.io/badge/external-50-06B6D4?style=flat-square" alt="50 external merges" />
+  <img src="https://img.shields.io/badge/external_repos-19-22C55E?style=flat-square" alt="19 external repos" />
   <img src="https://img.shields.io/badge/median_merge-1.3_days-F59E0B?style=flat-square" alt="median 1.3 days" />
 </p>
 
@@ -200,7 +211,7 @@
   </tbody>
 </table>
 
-<p align="center"><sub>…plus 10 more repos · <a href="./docs/merged-prs.md">full merged-PR ledger</a></sub></p>
+<p align="center"><sub>…plus 11 more repos · <a href="./docs/merged-prs.md">full merged-PR ledger</a></sub></p>
 
 ### 📈 Contribution graph
 

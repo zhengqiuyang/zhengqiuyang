@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/awesome_dsh_plugin-10_plugins_%C2%B7_24.5k%E2%98%85-22C55E?style=flat-square" alt="awesome" />
   <img src="https://img.shields.io/badge/%E5%90%88%E8%BF%9B-526k%2B%E2%98%85_%E5%BC%80%E6%BA%90-06B6D4?style=flat-square" alt="reach" />
   <img src="https://img.shields.io/badge/%E5%90%88%E5%B9%B6_PRs-51-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-18-06B6D4?style=flat-square" alt="external repos" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-19-06B6D4?style=flat-square" alt="external repos" />
   <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3d-22C55E?style=flat-square" alt="median merge" />
 </p>
 
@@ -95,7 +95,7 @@
 
 ### 🏆 精选修复
 
-<p align="center"><sub>七个合并修复，展示工作形状——每个链接都指向真实 PR。</sub></p>
+<p align="center"><sub>八个合并修复，展示工作形状——每个链接都指向真实 PR。</sub></p>
 
 #### 1. DeerFlow —— 沙箱读取失败反而绕过了写入门禁
 
@@ -168,21 +168,32 @@
 
 <p align="center"><img src="assets/case-nest.svg" width="720" alt="NestJS streamed multipart disconnect" /></p>
 
+
+#### 8. Chrome DevTools MCP —— telemetry 管道关闭导致服务器崩溃
+
+[`ChromeDevTools/chrome-devtools-mcp#3651`](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3651) · 已合并
+
+**Bug：**`WatchdogClient.send()` 只捕获同步 `stdin.write()` 异常，没有监听异步 `stdin` 的 `'error'` 事件；watchdog 管道关闭后，`EPIPE` 绕过 try/catch，直接杀掉 MCP server。
+
+**Fix：**给 `stdin` 挂错误处理并丢弃消息；watchdog 死掉后 server 仍存活。Node 24 探针复现了异步 EPIPE 崩溃。
+
+<p align="center"><img src="assets/case-chrome.svg" width="720" alt="Watchdog stdin EPIPE" /></p>
+
 ### 🧭 能力地图
 
 | 方向 | 代表工作 |
 |---|---|
 | **数据完整性** | 备份/恢复/导出原子性 —— Mika #745/#746/#767；读写门禁 —— DeerFlow #8757 |
 | **协议与解析** | diff/YAML/Markdown 围栏 —— pr-agent #5178/#5176；LightRAG #4692 |
-| **运行时与生命周期** | 编码器调度 —— hyperframes #8019；流式 multipart 断连 —— Nest #18774；zeroconf 生命周期 —— HA #191601 |
+| **运行时与生命周期** | 编码器调度 —— hyperframes #8019；流式 multipart 断连 —— Nest #18774；watchdog 管道崩溃 —— chrome-devtools-mcp #3651；zeroconf 生命周期 —— HA #191601 |
 | **安全边界** | 沙箱读取上限 —— DeerFlow #8757；用户原文转义 —— Mika #912 |
 
 ### 📊 数据
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E5%90%88%E5%B9%B6-53-7C3AED?style=flat-square" alt="53 authored merges" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8-49-06B6D4?style=flat-square" alt="49 external merges" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-18-22C55E?style=flat-square" alt="18 external repos" />
+  <img src="https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E5%90%88%E5%B9%B6-54-7C3AED?style=flat-square" alt="54 authored merges" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8-50-06B6D4?style=flat-square" alt="50 external merges" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-19-22C55E?style=flat-square" alt="19 external repos" />
   <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3_%E5%A4%A9-F59E0B?style=flat-square" alt="median 1.3 days" />
 </p>
 
@@ -200,7 +211,7 @@
   </tbody>
 </table>
 
-<p align="center"><sub>另有 10 个仓库 · <a href="./docs/merged-prs.md">完整合并台账</a></sub></p>
+<p align="center"><sub>另有 11 个仓库 · <a href="./docs/merged-prs.md">完整合并台账</a></sub></p>
 
 ### 📈 贡献曲线
 

@@ -1,9 +1,10 @@
 # Merged PR ledger
 
-**53 authored merges** — 49 external, 4 own repositories. Sorted by merge date.
+**54 authored merges** — 50 external, 4 own repositories. Sorted by merge date.
 
 | Merged | Repository | PR | Title |
 |---|---|---|---|
+| 2026-11-30 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | [#3651](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3651) | fix(telemetry): handle asynchronous stdin errors in WatchdogClient |
 | 2026-11-30 | [nestjs/nest](https://github.com/nestjs/nest) | [#18774](https://github.com/nestjs/nest/pull/18774) | fix(fastify): fail streamed multipart parsing when client disconnects |
 | 2026-11-29 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | [#8758](https://github.com/bytedance/deer-flow/pull/8758) | fix(skills): reject corrupt compressed and encrypted .skill archive members with 400 |
 | 2026-11-29 | [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | [#5176](https://github.com/The-PR-Agent/pr-agent/pull/5176) | fix(yaml): recover tilde YAML blocks embedded in prose |
