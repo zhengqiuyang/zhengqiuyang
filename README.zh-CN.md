@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/awesome_dsh_plugin-10_plugins_%C2%B7_24.5k%E2%98%85-22C55E?style=flat-square" alt="awesome" />
   <img src="https://img.shields.io/badge/%E5%90%88%E8%BF%9B-526k%2B%E2%98%85_%E5%BC%80%E6%BA%90-06B6D4?style=flat-square" alt="reach" />
   <img src="https://img.shields.io/badge/%E5%90%88%E5%B9%B6_PRs-51-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-17-06B6D4?style=flat-square" alt="external repos" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-18-06B6D4?style=flat-square" alt="external repos" />
   <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3d-22C55E?style=flat-square" alt="median merge" />
 </p>
 
@@ -95,7 +95,7 @@
 
 ### 🏆 精选修复
 
-<p align="center"><sub>六个合并修复，展示工作形状——每个链接都指向真实 PR。</sub></p>
+<p align="center"><sub>七个合并修复，展示工作形状——每个链接都指向真实 PR。</sub></p>
 
 #### 1. DeerFlow —— 沙箱读取失败反而绕过了写入门禁
 
@@ -157,21 +157,32 @@
 
 <p align="center"><img src="assets/case-ha.svg" width="720" alt="Home Assistant WLED discovery" /></p>
 
+
+#### 7. NestJS —— 流式 multipart 断连后请求永久挂起
+
+[`nestjs/nest#18774`](https://github.com/nestjs/nest/pull/18774) · 已合并
+
+**Bug：**文件流拦截器直接 `await` multipart iterator，没有监听客户端断开；畸形 part header 加连接关闭会让请求永久 pending。
+
+**Fix：**用 `rejectWhenDisconnected` 与 iterator 做竞态，在 `finally` 停止监听，并补断连回归测试。
+
+<p align="center"><img src="assets/case-nest.svg" width="720" alt="NestJS streamed multipart disconnect" /></p>
+
 ### 🧭 能力地图
 
 | 方向 | 代表工作 |
 |---|---|
 | **数据完整性** | 备份/恢复/导出原子性 —— Mika #745/#746/#767；读写门禁 —— DeerFlow #8757 |
 | **协议与解析** | diff/YAML/Markdown 围栏 —— pr-agent #5178/#5176；LightRAG #4692 |
-| **运行时与生命周期** | 编码器调度 —— hyperframes #8019；zeroconf 生命周期 —— HA #191601 |
+| **运行时与生命周期** | 编码器调度 —— hyperframes #8019；流式 multipart 断连 —— Nest #18774；zeroconf 生命周期 —— HA #191601 |
 | **安全边界** | 沙箱读取上限 —— DeerFlow #8757；用户原文转义 —— Mika #912 |
 
 ### 📊 数据
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E5%90%88%E5%B9%B6-52-7C3AED?style=flat-square" alt="52 authored merges" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8-48-06B6D4?style=flat-square" alt="48 external merges" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-17-22C55E?style=flat-square" alt="17 external repos" />
+  <img src="https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E5%90%88%E5%B9%B6-53-7C3AED?style=flat-square" alt="53 authored merges" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8-49-06B6D4?style=flat-square" alt="49 external merges" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-18-22C55E?style=flat-square" alt="18 external repos" />
   <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3_%E5%A4%A9-F59E0B?style=flat-square" alt="median 1.3 days" />
 </p>
 
@@ -189,7 +200,7 @@
   </tbody>
 </table>
 
-<p align="center"><sub>另有 9 个仓库 · <a href="./docs/merged-prs.md">完整合并台账</a></sub></p>
+<p align="center"><sub>另有 10 个仓库 · <a href="./docs/merged-prs.md">完整合并台账</a></sub></p>
 
 ### 📈 贡献曲线
 

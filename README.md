@@ -16,8 +16,8 @@
   <img src="https://img.shields.io/badge/repos_built-50-7C3AED?style=flat-square&logo=github&logoColor=white" alt="repos" />
   <img src="https://img.shields.io/badge/awesome_dsh_plugin-10_plugins_%C2%B7_24.5k%E2%98%85-22C55E?style=flat-square" alt="awesome" />
   <img src="https://img.shields.io/badge/merged_into-526k%2B%E2%98%85_of_OSS-06B6D4?style=flat-square" alt="reach" />
-  <img src="https://img.shields.io/badge/merged_PRs-52-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
-  <img src="https://img.shields.io/badge/external_repos-17-06B6D4?style=flat-square" alt="external repos" />
+  <img src="https://img.shields.io/badge/merged_PRs-53-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
+  <img src="https://img.shields.io/badge/external_repos-18-06B6D4?style=flat-square" alt="external repos" />
   <img src="https://img.shields.io/badge/median_merge-1.3d-22C55E?style=flat-square" alt="median merge" />
 </p>
 
@@ -26,7 +26,7 @@
   <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-06B6D4?style=flat-square" alt="简体中文" /></a>
 </p>
 
-<p align="center">🧭 building deterministic agent tooling · 52 merged PRs across 17 external repos</p>
+<p align="center">🧭 building deterministic agent tooling · 53 merged PRs across 17 external repos</p>
 
 ### 🧰 Projects
 
@@ -95,7 +95,7 @@
 
 ### 🏆 Selected fixes
 
-<p align="center"><sub>Six merged fixes that show the shape of the work — every link goes to the real PR.</sub></p>
+<p align="center"><sub>Seven merged fixes that show the shape of the work — every link goes to the real PR.</sub></p>
 
 #### 1. DeerFlow — a failed sandbox read disabled the write gate
 
@@ -157,21 +157,32 @@
 
 <p align="center"><img src="assets/case-ha.svg" width="720" alt="Home Assistant WLED discovery" /></p>
 
+
+#### 7. NestJS — a streamed multipart request hung after disconnect
+
+[`nestjs/nest#18774`](https://github.com/nestjs/nest/pull/18774) · merged
+
+**Bug:** the file-stream interceptor awaited the multipart iterator without racing the client disconnect. A malformed part header plus a client close left the request pending forever.
+
+**Fix:** race the iterator against `rejectWhenDisconnected`, stop the listener in `finally`, and cover the disconnect path in the interceptor tests.
+
+<p align="center"><img src="assets/case-nest.svg" width="720" alt="NestJS streamed multipart disconnect" /></p>
+
 ### 🧭 Capability map
 
 | Area | Representative work |
 |---|---|
 | **Data integrity** | backup / restore / export atomicity — Mika #745/#746/#767; read-before-write gate — DeerFlow #8757 |
 | **Protocol & parsing** | diff/YAML/Markdown fences — pr-agent #5178/#5176; LightRAG #4692 |
-| **Runtime & lifecycle** | encoder scheduling — hyperframes #8019; zeroconf lifecycle — HA #191601 |
+| **Runtime & lifecycle** | encoder scheduling — hyperframes #8019; streamed multipart disconnect — Nest #18774; zeroconf lifecycle — HA #191601 |
 | **Security boundaries** | sandbox read limits — DeerFlow #8757; literal-user-text escaping — Mika #912 |
 
 ### 📊 By the numbers
 
 <p align="center">
-  <img src="https://img.shields.io/badge/authored_merges-52-7C3AED?style=flat-square" alt="52 authored merges" />
-  <img src="https://img.shields.io/badge/external-48-06B6D4?style=flat-square" alt="48 external merges" />
-  <img src="https://img.shields.io/badge/external_repos-17-22C55E?style=flat-square" alt="17 external repos" />
+  <img src="https://img.shields.io/badge/authored_merges-53-7C3AED?style=flat-square" alt="53 authored merges" />
+  <img src="https://img.shields.io/badge/external-49-06B6D4?style=flat-square" alt="49 external merges" />
+  <img src="https://img.shields.io/badge/external_repos-18-22C55E?style=flat-square" alt="18 external repos" />
   <img src="https://img.shields.io/badge/median_merge-1.3_days-F59E0B?style=flat-square" alt="median 1.3 days" />
 </p>
 
@@ -189,7 +200,7 @@
   </tbody>
 </table>
 
-<p align="center"><sub>…plus 9 more repos · <a href="./docs/merged-prs.md">full merged-PR ledger</a></sub></p>
+<p align="center"><sub>…plus 10 more repos · <a href="./docs/merged-prs.md">full merged-PR ledger</a></sub></p>
 
 ### 📈 Contribution graph
 
