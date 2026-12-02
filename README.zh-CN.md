@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/awesome_dsh_plugin-10_plugins_%C2%B7_24.5k%E2%98%85-22C55E?style=flat-square" alt="awesome" />
   <img src="https://img.shields.io/badge/%E5%90%88%E8%BF%9B-526k%2B%E2%98%85_%E5%BC%80%E6%BA%90-06B6D4?style=flat-square" alt="reach" />
   <img src="https://img.shields.io/badge/%E5%90%88%E5%B9%B6_PRs-51-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-19-06B6D4?style=flat-square" alt="external repos" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-23-06B6D4?style=flat-square" alt="external repos" />
   <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3d-22C55E?style=flat-square" alt="median merge" />
 </p>
 
@@ -179,6 +179,17 @@
 
 <p align="center"><img src="assets/case-chrome.svg" width="720" alt="Watchdog stdin EPIPE" /></p>
 
+### 🆕 最近合并
+
+| 仓库 | PR | 改了什么 |
+|---|---|---|
+| `huggingface/transformers` | [#51545](https://github.com/huggingface/transformers/pull/51545) | SmolVLM 在 `_get_num_multimodal_tokens` 中正确统计视频 token |
+| `deepset-ai/haystack` | [#13739](https://github.com/deepset-ai/haystack/pull/13739) | Pipeline 反序列化拒绝非 mapping 输入并给出明确错误 |
+| `ChromeDevTools/chrome-devtools-mcp` | [#3649](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3649) | 连接日志脱敏 `wsOptions.headers` |
+| `open-jarvis/OpenJarvis` | [#1410](https://github.com/open-jarvis/OpenJarvis/pull/1410) · [#1411](https://github.com/open-jarvis/OpenJarvis/pull/1411) | MCP/A2A 工具标记为非本地；合并摘要保持顺序 |
+| `JuneYaooo/rea-video` | [#104](https://github.com/JuneYaooo/rea-video/pull/104) · [#105](https://github.com/JuneYaooo/rea-video/pull/105) · [#106](https://github.com/JuneYaooo/rea-video/pull/106) | 音频切片/fps 裁剪；跨平台路径安全 |
+| `nestjs/nest` | [#18774](https://github.com/nestjs/nest/pull/18774) | 客户端断连时流式 multipart 解析干净失败 |
+
 ### 🧭 能力地图
 
 | 方向 | 代表工作 |
@@ -191,9 +202,9 @@
 ### 📊 数据
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E5%90%88%E5%B9%B6-54-7C3AED?style=flat-square" alt="54 authored merges" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8-50-06B6D4?style=flat-square" alt="50 external merges" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-19-22C55E?style=flat-square" alt="19 external repos" />
+  <img src="https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E5%90%88%E5%B9%B6-63-7C3AED?style=flat-square" alt="63 authored merges" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8-59-06B6D4?style=flat-square" alt="59 external merges" />
+  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-23-22C55E?style=flat-square" alt="23 external repos" />
   <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3_%E5%A4%A9-F59E0B?style=flat-square" alt="median 1.3 days" />
 </p>
 
@@ -205,6 +216,10 @@
     <tr><td><a href="https://github.com/wangzan101/Mika">wangzan101/Mika</a></td><td align="center">5</td></tr>
     <tr><td><a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin">awesome-dsh-plugin</a></td><td align="center">5</td></tr>
     <tr><td><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></td><td align="center">4</td></tr>
+    <tr><td><a href="https://github.com/JuneYaooo/rea-video">JuneYaooo/rea-video</a></td><td align="center">3</td></tr>
+    <tr><td><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a></td><td align="center">3</td></tr>
+    <tr><td><a href="https://github.com/open-jarvis/OpenJarvis">open-jarvis/OpenJarvis</a></td><td align="center">2</td></tr>
+    <tr><td><a href="https://github.com/bytedance/deer-flow">bytedance/deer-flow</a></td><td align="center">2</td></tr>
     <tr><td><a href="https://github.com/headroomlabs-ai/headroom">headroomlabs-ai/headroom</a></td><td align="center">2</td></tr>
     <tr><td><a href="https://github.com/TestSprite/testsprite-cli">TestSprite/testsprite-cli</a></td><td align="center">2</td></tr>
     <tr><td><a href="https://github.com/opengeos/geoai">opengeos/geoai</a></td><td align="center">2</td></tr>

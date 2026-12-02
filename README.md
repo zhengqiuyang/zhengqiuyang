@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/awesome_dsh_plugin-10_plugins_%C2%B7_24.5k%E2%98%85-22C55E?style=flat-square" alt="awesome" />
   <img src="https://img.shields.io/badge/merged_into-526k%2B%E2%98%85_of_OSS-06B6D4?style=flat-square" alt="reach" />
   <img src="https://img.shields.io/badge/merged_PRs-54-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
-  <img src="https://img.shields.io/badge/external_repos-19-06B6D4?style=flat-square" alt="external repos" />
+  <img src="https://img.shields.io/badge/external_repos-23-06B6D4?style=flat-square" alt="external repos" />
   <img src="https://img.shields.io/badge/median_merge-1.3d-22C55E?style=flat-square" alt="median merge" />
 </p>
 
@@ -179,6 +179,17 @@
 
 <p align="center"><img src="assets/case-chrome.svg" width="720" alt="Watchdog stdin EPIPE" /></p>
 
+### 🆕 Recently merged
+
+| Repository | PR | What changed |
+|---|---|---|
+| `huggingface/transformers` | [#51545](https://github.com/huggingface/transformers/pull/51545) | SmolVLM video token counting in `_get_num_multimodal_tokens` |
+| `deepset-ai/haystack` | [#13739](https://github.com/deepset-ai/haystack/pull/13739) | Pipeline deserialization rejects non-mapping input with a clear error |
+| `ChromeDevTools/chrome-devtools-mcp` | [#3649](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3649) | Redact `wsOptions.headers` from connection logs |
+| `open-jarvis/OpenJarvis` | [#1410](https://github.com/open-jarvis/OpenJarvis/pull/1410) · [#1411](https://github.com/open-jarvis/OpenJarvis/pull/1411) | MCP/A2A tools marked non-local; consolidation keeps summary order |
+| `JuneYaooo/rea-video` | [#104](https://github.com/JuneYaooo/rea-video/pull/104) · [#105](https://github.com/JuneYaooo/rea-video/pull/105) · [#106](https://github.com/JuneYaooo/rea-video/pull/106) | Clamp audio slices and fps; cross-platform path safety |
+| `nestjs/nest` | [#18774](https://github.com/nestjs/nest/pull/18774) | Streamed multipart parsing fails cleanly when the client disconnects |
+
 ### 🧭 Capability map
 
 | Area | Representative work |
@@ -191,9 +202,9 @@
 ### 📊 By the numbers
 
 <p align="center">
-  <img src="https://img.shields.io/badge/authored_merges-54-7C3AED?style=flat-square" alt="54 authored merges" />
-  <img src="https://img.shields.io/badge/external-50-06B6D4?style=flat-square" alt="50 external merges" />
-  <img src="https://img.shields.io/badge/external_repos-19-22C55E?style=flat-square" alt="19 external repos" />
+  <img src="https://img.shields.io/badge/authored_merges-63-7C3AED?style=flat-square" alt="63 authored merges" />
+  <img src="https://img.shields.io/badge/external-59-06B6D4?style=flat-square" alt="59 external merges" />
+  <img src="https://img.shields.io/badge/external_repos-23-22C55E?style=flat-square" alt="23 external repos" />
   <img src="https://img.shields.io/badge/median_merge-1.3_days-F59E0B?style=flat-square" alt="median 1.3 days" />
 </p>
 
@@ -205,6 +216,10 @@
     <tr><td><a href="https://github.com/wangzan101/Mika">wangzan101/Mika</a></td><td align="center">5</td></tr>
     <tr><td><a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin">awesome-dsh-plugin</a></td><td align="center">5</td></tr>
     <tr><td><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></td><td align="center">4</td></tr>
+    <tr><td><a href="https://github.com/JuneYaooo/rea-video">JuneYaooo/rea-video</a></td><td align="center">3</td></tr>
+    <tr><td><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a></td><td align="center">3</td></tr>
+    <tr><td><a href="https://github.com/open-jarvis/OpenJarvis">open-jarvis/OpenJarvis</a></td><td align="center">2</td></tr>
+    <tr><td><a href="https://github.com/bytedance/deer-flow">bytedance/deer-flow</a></td><td align="center">2</td></tr>
     <tr><td><a href="https://github.com/headroomlabs-ai/headroom">headroomlabs-ai/headroom</a></td><td align="center">2</td></tr>
     <tr><td><a href="https://github.com/TestSprite/testsprite-cli">TestSprite/testsprite-cli</a></td><td align="center">2</td></tr>
     <tr><td><a href="https://github.com/opengeos/geoai">opengeos/geoai</a></td><td align="center">2</td></tr>

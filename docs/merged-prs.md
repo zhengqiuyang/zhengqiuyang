@@ -1,9 +1,18 @@
 # Merged PR ledger
 
-**54 authored merges** — 50 external, 4 own repositories. Sorted by merge date.
+**63 authored merges** — 59 external, 4 own repositories. Sorted by merge date.
 
 | Merged | Repository | PR | Title |
 |---|---|---|---|
+| 2026-12-02 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | [#106](https://github.com/JuneYaooo/rea-video/pull/106) | clean-paths: handle cross-platform rooted paths and Windows backslashes in commands |
+| 2026-12-02 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | [#105](https://github.com/JuneYaooo/rea-video/pull/105) | drive: pass clamped fps to iter_frames when cutting segments |
+| 2026-12-02 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | [#104](https://github.com/JuneYaooo/rea-video/pull/104) | audio: clamp vocal_style slices to signal length and use actual step duration |
+| 2026-12-01 | [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | [#1411](https://github.com/open-jarvis/OpenJarvis/pull/1411) | fix(sessions): preserve recent messages and summary order on consolidation |
+| 2026-12-01 | [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | [#1410](https://github.com/open-jarvis/OpenJarvis/pull/1410) | fix(security): mark MCPToolAdapter and A2AAgentTool as non-local |
+| 2026-12-01 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | [#3649](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3649) | fix(browser): redact wsOptions.headers from connection logs |
+| 2026-12-01 | [huggingface/transformers](https://github.com/huggingface/transformers) | [#51545](https://github.com/huggingface/transformers/pull/51545) | SmolVLM: count video tokens in `_get_num_multimodal_tokens` |
+| 2026-12-01 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | [#13739](https://github.com/deepset-ai/haystack/pull/13739) | fix: reject non-mapping input when deserializing a Pipeline |
+| 2026-12-01 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | [#3650](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3650) | fix: wait for all running queues in TaskRunner.pause() |
 | 2026-11-30 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | [#3651](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3651) | fix(telemetry): handle asynchronous stdin errors in WatchdogClient |
 | 2026-11-30 | [nestjs/nest](https://github.com/nestjs/nest) | [#18774](https://github.com/nestjs/nest/pull/18774) | fix(fastify): fail streamed multipart parsing when client disconnects |
 | 2026-11-29 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | [#8758](https://github.com/bytedance/deer-flow/pull/8758) | fix(skills): reject corrupt compressed and encrypted .skill archive members with 400 |
