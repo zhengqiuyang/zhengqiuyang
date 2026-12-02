@@ -17,8 +17,6 @@
   <img src="https://img.shields.io/badge/awesome_dsh_plugin-10_plugins_%C2%B7_24.5k%E2%98%85-22C55E?style=flat-square" alt="awesome" />
   <img src="https://img.shields.io/badge/%E5%90%88%E8%BF%9B-526k%2B%E2%98%85_%E5%BC%80%E6%BA%90-06B6D4?style=flat-square" alt="reach" />
   <img src="https://img.shields.io/badge/%E5%90%88%E5%B9%B6_PRs-51-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-23-06B6D4?style=flat-square" alt="external repos" />
-  <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3d-22C55E?style=flat-square" alt="median merge" />
 </p>
 
 <p align="center">
@@ -93,140 +91,19 @@
 
 </div>
 
-### 🏆 精选修复
+### 🏆 精选工作
 
-<p align="center"><sub>八个合并修复，展示工作形状——每个链接都指向真实 PR。</sub></p>
+- **DeerFlow #8757** —— 沙箱 `read_file` 对超限文件抛 `EFBIG`，读写门禁不能被超大文件绕过。
+- **pr-agent #5178** —— Bitbucket Cloud 读取失败时标记为不可读，不再看起来像空内容。
+- **Transformers #51545** —— SmolVLM 在 `_get_num_multimodal_tokens` 中统计视频 token，vLLM 的视频路径可用。
+- **Mika #912** —— Markdown 导出转义用户原文中的列表、删除线和 setext 标题。
 
-#### 1. DeerFlow —— 沙箱读取失败反而绕过了写入门禁
+### 📊 概览
 
-[`bytedance/deer-flow#8757`](https://github.com/bytedance/deer-flow/pull/8757) · 已合并
+63 个合并 PR · 59 个外部 · 23 个外部仓库 · 中位合并 1.3 天  
+最活跃：`pr-agent` 12 · `home-assistant` 6 · `Mika` 5
 
-**Bug：**`BoxdSandbox.read_file` 把 `OSError(EFBIG)` 吞成 `"Error: ..."` 字符串，`ReadBeforeWriteMiddleware` 把“读不了”当成可放行，`str_replace_tool` 甚至能把超过 100 MB 的文件覆写成错误文本。
-
-**修复：**在真实读取路径上抛 `EFBIG`，门禁改为阻断写入；测试覆盖门禁和 `str_replace` 路径。
-
-<p align="center"><img src="assets/case-deerflow.svg" width="720" alt="DeerFlow EFBIG / write gate" /></p>
-
-#### 2. pr-agent —— Bitbucket 读取失败被当成空内容
-
-[`The-PR-Agent/pr-agent#5178`](https://github.com/The-PR-Agent/pr-agent/pull/5178) · 已合并
-
-**Bug：**Bitbucket Cloud 文件内容异常被转成 `""`，`content_fetch_failed` 仍是 false，review 输出显示空 diff，而不是“无法读取，请人工检查”。
-
-**修复：**通过真实 `get_diff_files` 路径传播失败、设置标志、清空 patch；404 仍保持“空文件”语义。维护者评价：*“Thanks for turning that around so quickly.”*
-
-<p align="center"><img src="assets/case-bitbucket.svg" width="720" alt="Bitbucket content fetch" /></p>
-
-#### 3. Mika —— 用户原文被渲染成 Markdown 结构
-
-[`wangzan101/Mika#912`](https://github.com/wangzan101/Mika/pull/912) · 已合并
-
-**Bug：**导出的用户原文没有转义，`- item`、`1. item`、`~~text~~`、`===` 会变成列表、删除线和 setext 标题。
-
-**修复：**转义行首标记，覆盖 1–3 个前导空格；4 个以上空格保留为缩进代码块。回归测试走完整导出后端。
-
-<p align="center"><img src="assets/case-mika.svg" width="720" alt="Mika Markdown escaping" /></p>
-
-#### 4. LightRAG —— 更长代码围栏逃过了解析
-
-[`HKUDS/LightRAG#4692`](https://github.com/HKUDS/LightRAG/pull/4692) · 已合并
-
-**Bug：**`strip_markdown_code_fence` 只认三反引号围栏，四反引号以上的反引号/波浪线围栏进入 JSON 重建路径。
-
-**修复：**按围栏字符和长度匹配，只剥离匹配的闭合围栏，普通围栏行为不变。
-
-<p align="center"><img src="assets/case-lightrag.svg" width="720" alt="LightRAG fence parsing" /></p>
-
-#### 5. hyperframes —— 重叠渲染抢占编码器核心
-
-[`heygen-com/hyperframes#8019`](https://github.com/heygen-com/hyperframes/pull/8019) · 已合并
-
-**Bug：**软件编码器用满所有核心，与重叠渲染的采集路径争抢资源。
-
-**修复：**只使用采集后剩余的核心；渲染与 lint timing 回归测试保留。
-
-<p align="center"><img src="assets/case-hyperframes.svg" width="720" alt="hyperframes encoder cores" /></p>
-
-#### 6. Home Assistant —— WLED 条目消失导致发现崩溃
-
-[`home-assistant/core#191601`](https://github.com/home-assistant/core/pull/191601) · 已合并
-
-**Bug：**WLED zeroconf 发现遇到已被忽略、且已从数据源消失的条目时抛 `KeyError`。
-
-**修复：**查表前校验存在性，正常发现路径不变。
-
-<p align="center"><img src="assets/case-ha.svg" width="720" alt="Home Assistant WLED discovery" /></p>
-
-
-#### 7. NestJS —— 流式 multipart 断连后请求永久挂起
-
-[`nestjs/nest#18774`](https://github.com/nestjs/nest/pull/18774) · 已合并
-
-**Bug：**文件流拦截器直接 `await` multipart iterator，没有监听客户端断开；畸形 part header 加连接关闭会让请求永久 pending。
-
-**Fix：**用 `rejectWhenDisconnected` 与 iterator 做竞态，在 `finally` 停止监听，并补断连回归测试。
-
-<p align="center"><img src="assets/case-nest.svg" width="720" alt="NestJS streamed multipart disconnect" /></p>
-
-
-#### 8. Chrome DevTools MCP —— telemetry 管道关闭导致服务器崩溃
-
-[`ChromeDevTools/chrome-devtools-mcp#3651`](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3651) · 已合并
-
-**Bug：**`WatchdogClient.send()` 只捕获同步 `stdin.write()` 异常，没有监听异步 `stdin` 的 `'error'` 事件；watchdog 管道关闭后，`EPIPE` 绕过 try/catch，直接杀掉 MCP server。
-
-**Fix：**给 `stdin` 挂错误处理并丢弃消息；watchdog 死掉后 server 仍存活。Node 24 探针复现了异步 EPIPE 崩溃。
-
-<p align="center"><img src="assets/case-chrome.svg" width="720" alt="Watchdog stdin EPIPE" /></p>
-
-### 🆕 最近合并
-
-| 仓库 | PR | 改了什么 |
-|---|---|---|
-| `huggingface/transformers` | [#51545](https://github.com/huggingface/transformers/pull/51545) | SmolVLM 在 `_get_num_multimodal_tokens` 中正确统计视频 token |
-| `deepset-ai/haystack` | [#13739](https://github.com/deepset-ai/haystack/pull/13739) | Pipeline 反序列化拒绝非 mapping 输入并给出明确错误 |
-| `ChromeDevTools/chrome-devtools-mcp` | [#3649](https://github.com/ChromeDevTools/chrome-devtools-mcp/pull/3649) | 连接日志脱敏 `wsOptions.headers` |
-| `open-jarvis/OpenJarvis` | [#1410](https://github.com/open-jarvis/OpenJarvis/pull/1410) · [#1411](https://github.com/open-jarvis/OpenJarvis/pull/1411) | MCP/A2A 工具标记为非本地；合并摘要保持顺序 |
-| `JuneYaooo/rea-video` | [#104](https://github.com/JuneYaooo/rea-video/pull/104) · [#105](https://github.com/JuneYaooo/rea-video/pull/105) · [#106](https://github.com/JuneYaooo/rea-video/pull/106) | 音频切片/fps 裁剪；跨平台路径安全 |
-| `nestjs/nest` | [#18774](https://github.com/nestjs/nest/pull/18774) | 客户端断连时流式 multipart 解析干净失败 |
-
-### 🧭 能力地图
-
-| 方向 | 代表工作 |
-|---|---|
-| **数据完整性** | 备份/恢复/导出原子性 —— Mika #745/#746/#767；读写门禁 —— DeerFlow #8757 |
-| **协议与解析** | diff/YAML/Markdown 围栏 —— pr-agent #5178/#5176；LightRAG #4692 |
-| **运行时与生命周期** | 编码器调度 —— hyperframes #8019；流式 multipart 断连 —— Nest #18774；watchdog 管道崩溃 —— chrome-devtools-mcp #3651；zeroconf 生命周期 —— HA #191601 |
-| **安全边界** | 沙箱读取上限 —— DeerFlow #8757；用户原文转义 —— Mika #912 |
-
-### 📊 数据
-
-<p align="center">
-  <img src="https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E5%90%88%E5%B9%B6-63-7C3AED?style=flat-square" alt="63 authored merges" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8-59-06B6D4?style=flat-square" alt="59 external merges" />
-  <img src="https://img.shields.io/badge/%E5%A4%96%E9%83%A8%E4%BB%93%E5%BA%93-23-22C55E?style=flat-square" alt="23 external repos" />
-  <img src="https://img.shields.io/badge/%E4%B8%AD%E4%BD%8D%E5%90%88%E5%B9%B6-1.3_%E5%A4%A9-F59E0B?style=flat-square" alt="median 1.3 days" />
-</p>
-
-<table align="center">
-  <thead><tr><th align="center">仓库</th><th align="center">合并数</th></tr></thead>
-  <tbody>
-    <tr><td><a href="https://github.com/The-PR-Agent/pr-agent">The-PR-Agent/pr-agent</a></td><td align="center">12</td></tr>
-    <tr><td><a href="https://github.com/home-assistant/core">home-assistant/core</a></td><td align="center">6</td></tr>
-    <tr><td><a href="https://github.com/wangzan101/Mika">wangzan101/Mika</a></td><td align="center">5</td></tr>
-    <tr><td><a href="https://github.com/awesome-dsh-plugin/awesome-dsh-plugin">awesome-dsh-plugin</a></td><td align="center">5</td></tr>
-    <tr><td><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></td><td align="center">4</td></tr>
-    <tr><td><a href="https://github.com/JuneYaooo/rea-video">JuneYaooo/rea-video</a></td><td align="center">3</td></tr>
-    <tr><td><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a></td><td align="center">3</td></tr>
-    <tr><td><a href="https://github.com/open-jarvis/OpenJarvis">open-jarvis/OpenJarvis</a></td><td align="center">2</td></tr>
-    <tr><td><a href="https://github.com/bytedance/deer-flow">bytedance/deer-flow</a></td><td align="center">2</td></tr>
-    <tr><td><a href="https://github.com/headroomlabs-ai/headroom">headroomlabs-ai/headroom</a></td><td align="center">2</td></tr>
-    <tr><td><a href="https://github.com/TestSprite/testsprite-cli">TestSprite/testsprite-cli</a></td><td align="center">2</td></tr>
-    <tr><td><a href="https://github.com/opengeos/geoai">opengeos/geoai</a></td><td align="center">2</td></tr>
-  </tbody>
-</table>
-
-<p align="center"><sub>另有 11 个仓库 · <a href="./docs/merged-prs.md">完整合并台账</a></sub></p>
+[完整合并台账](docs/merged-prs.md)
 
 ### 📈 贡献曲线
 
@@ -247,7 +124,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>数字采集于 2026-11-30 GitHub API · 每一条都能点开上面的链接验证</sub></p>
+<p align="center"><sub>数字采集于 2026-12-03 GitHub API · 每一条都能点开上面的链接验证</sub></p>
 
 ### 🐍 贡献蛇
 
