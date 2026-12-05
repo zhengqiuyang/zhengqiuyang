@@ -1,9 +1,11 @@
 # Merged PR ledger
 
-**71 authored merges** — 67 external, 4 own repositories. Sorted by merge date.
+**73 authored merges** — 69 external, 4 own repositories. Sorted by merge date.
 
 | Merged | Repository | PR | Title |
 |---|---|---|---|
+| 2026-12-05 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | [#111](https://github.com/JuneYaooo/rea-video/pull/111) | remake: write each timed adapt rewrite into exactly one unit |
+| 2026-12-05 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | [#112](https://github.com/JuneYaooo/rea-video/pull/112) | probe: count numeric and string AIGC flags in platform metadata |
 | 2026-12-04 | [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | [#1428](https://github.com/open-jarvis/OpenJarvis/pull/1428) | fix(tools): reject skill names that escape the skills directory |
 | 2026-12-04 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | [#4914](https://github.com/HKUDS/LightRAG/pull/4914) | fix(utils): reject embedded NUL in sidecar paths |
 | 2026-12-04 | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | [#1359](https://github.com/dsh-market/dsh-market/pull/1359) | fix(npmrc): use parent-path credentials for routed registries |
