@@ -100,7 +100,7 @@
 
 ### 📊 概览
 
-63 个合并 PR · 59 个外部 · 23 个外部仓库 · 中位合并 1.3 天  
+71 个合并 PR · 67 个外部 · 25 个外部仓库 · 中位合并 1.3 天  
 最活跃：`pr-agent` 12 · `home-assistant` 6 · `Mika` 5
 
 [完整合并台账](docs/merged-prs.md)
@@ -124,7 +124,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>数字采集于 2026-12-03 GitHub API · 每一条都能点开上面的链接验证</sub></p>
+<p align="center"><sub>数字采集于 2026-12-05 GitHub API · 每一条都能点开上面的链接验证</sub></p>
 
 ### 🐍 贡献蛇
 

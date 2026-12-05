@@ -1,9 +1,17 @@
 # Merged PR ledger
 
-**63 authored merges** — 59 external, 4 own repositories. Sorted by merge date.
+**71 authored merges** — 67 external, 4 own repositories. Sorted by merge date.
 
 | Merged | Repository | PR | Title |
 |---|---|---|---|
+| 2026-12-04 | [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | [#1428](https://github.com/open-jarvis/OpenJarvis/pull/1428) | fix(tools): reject skill names that escape the skills directory |
+| 2026-12-04 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | [#4914](https://github.com/HKUDS/LightRAG/pull/4914) | fix(utils): reject embedded NUL in sidecar paths |
+| 2026-12-04 | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | [#1359](https://github.com/dsh-market/dsh-market/pull/1359) | fix(npmrc): use parent-path credentials for routed registries |
+| 2026-12-03 | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | [#1345](https://github.com/dsh-market/dsh-market/pull/1345) | fix(http): fail closed before host connection readiness and recheck admission after body read |
+| 2026-12-02 | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | [#1344](https://github.com/dsh-market/dsh-market/pull/1344) | fix(policy): enforce organization allowlist and pins on update, migration, and compatibility search |
+| 2026-12-02 | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | [#1343](https://github.com/dsh-market/dsh-market/pull/1343) | fix(catalogs): strip custom headers on cross-origin catalog redirects |
+| 2026-12-02 | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | [#1342](https://github.com/dsh-market/dsh-market/pull/1342) | fix(log): redact URL userinfo credentials in sanitized logs and diagnostics |
+| 2026-12-02 | [github/spec-kit](https://github.com/github/spec-kit) | [#5602](https://github.com/github/spec-kit/pull/5602) | fix(junie): stop unrelated prose from suppressing the hook command note |
 | 2026-12-02 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | [#106](https://github.com/JuneYaooo/rea-video/pull/106) | clean-paths: handle cross-platform rooted paths and Windows backslashes in commands |
 | 2026-12-02 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | [#105](https://github.com/JuneYaooo/rea-video/pull/105) | drive: pass clamped fps to iter_frames when cutting segments |
 | 2026-12-02 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | [#104](https://github.com/JuneYaooo/rea-video/pull/104) | audio: clamp vocal_style slices to signal length and use actual step duration |
