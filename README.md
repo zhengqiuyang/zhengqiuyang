@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/repos_built-50-7C3AED?style=flat-square&logo=github&logoColor=white" alt="repos" />
   <img src="https://img.shields.io/badge/awesome_dsh_plugin-10_plugins_%C2%B7_24.5k%E2%98%85-22C55E?style=flat-square" alt="awesome" />
   <img src="https://img.shields.io/badge/merged_into-526k%2B%E2%98%85_of_OSS-06B6D4?style=flat-square" alt="reach" />
-  <img src="https://img.shields.io/badge/merged_PRs-73-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
+  <img src="https://img.shields.io/badge/merged_PRs-82-7C3AED?style=flat-square&logo=github&logoColor=white" alt="merged PRs" />
 </p>
 
 <p align="center">
@@ -100,7 +100,7 @@
 
 ### 📊 At a glance
 
-73 merged PRs · 69 external · 25 external repos · median merge 1.3 days  
+82 merged PRs · 78 external · 27 external repos · median merge 1.3 days  
 Most active: `pr-agent` 12 · `home-assistant` 6 · `Mika` 5
 
 [Full merged-PR ledger](docs/merged-prs.md)
@@ -124,7 +124,7 @@ Most active: `pr-agent` 12 · `home-assistant` 6 · `Mika` 5
   </tr>
 </table>
 
-<p align="center"><sub>numbers collected 2026-12-05 via GitHub API — every claim verifiable through the links above</sub></p>
+<p align="center"><sub>numbers collected 2026-12-10 via GitHub API — every claim verifiable through the links above</sub></p>
 
 ### 🐍 Contribution snake
 

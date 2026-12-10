@@ -1,9 +1,18 @@
 # Merged PR ledger
 
-**73 authored merges** — 69 external, 4 own repositories. Sorted by merge date.
+**82 authored merges** — 78 external, 4 own repositories. Sorted by merge date.
 
 | Merged | Repository | PR | Title |
 |---|---|---|---|
+| 2026-12-09 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [#8246](https://github.com/heygen-com/hyperframes/pull/8246) | fix(engine): honor a px object-position in the HDR image resampler |
+| 2026-12-09 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | [#124](https://github.com/JuneYaooo/rea-video/pull/124) | integrations: enforce output sandbox for model_options in run_remake |
+| 2026-12-08 | [docling-project/docling](https://github.com/docling-project/docling) | [#5661](https://github.com/docling-project/docling/pull/5661) | fix(utils): raise on HTTP error responses in download_url_with_progress |
+| 2026-12-08 | [docling-project/docling](https://github.com/docling-project/docling) | [#5659](https://github.com/docling-project/docling/pull/5659) | fix(ods): forward image_loader when converting ODS table cells |
+| 2026-12-07 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [#8605](https://github.com/heygen-com/hyperframes/pull/8605) | fix(telemetry): withhold skill beacons until the first-run notice |
+| 2026-12-06 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | [#274](https://github.com/Thysrael/Horizon/pull/274) | fix(security): cap streamed article response size in safe_request |
+| 2026-12-06 | [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | [#1427](https://github.com/open-jarvis/OpenJarvis/pull/1427) | fix(connectors): compare Apple Health export dates as instants |
+| 2026-12-05 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | [#267](https://github.com/Thysrael/Horizon/pull/267) | fix(rss): strip credentials and query params from feed fallback URLs and IDs |
+| 2026-12-05 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | [#268](https://github.com/Thysrael/Horizon/pull/268) | fix(pages): wrap generated Jekyll post bodies in escaped Liquid raw blocks |
 | 2026-12-05 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | [#111](https://github.com/JuneYaooo/rea-video/pull/111) | remake: write each timed adapt rewrite into exactly one unit |
 | 2026-12-05 | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | [#112](https://github.com/JuneYaooo/rea-video/pull/112) | probe: count numeric and string AIGC flags in platform metadata |
 | 2026-12-04 | [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis) | [#1428](https://github.com/open-jarvis/OpenJarvis/pull/1428) | fix(tools): reject skill names that escape the skills directory |
